@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# capybara master references URI in capybara/session/config.rb without requiring it.
+require "uri"
 require "capybara/wait_image"
 require "capybara/rspec"
 require_relative "app"
